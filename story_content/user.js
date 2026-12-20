@@ -2,7 +2,7 @@ function ExecuteScript(strId)
 {
   switch (strId)
   {
-      case "6Sebo8va0wN":
+      case "6ebt7fkq0DL":
         Script1();
         break;
   }
